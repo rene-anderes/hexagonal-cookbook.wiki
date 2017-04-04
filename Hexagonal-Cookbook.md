@@ -12,3 +12,8 @@ Vorteile:
 ![Component Diagram](https://github.com/rene-anderes/hexagonal-cookbook/blob/master/docu/Component%20Diagram.jpg)
 ## Klassendiagramm
 ![Class Diagramm](https://github.com/rene-anderes/hexagonal-cookbook/blob/master/docu/Domain%20Class%20Diagram.jpg)
+
+# Informationen
+* [Hexagonal Architecture Is Powerful](https://dzone.com/articles/hexagonal-architecture-is-powerful)
+* [Hello, Hexagonal Architecture](https://dzone.com/articles/hello-hexagonal-architecture-1)
+* [hexagonale architecture](http://alistair.cockburn.us/Hexagonal+architecture)
