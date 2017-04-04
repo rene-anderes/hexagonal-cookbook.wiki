@@ -9,4 +9,4 @@ Vorteile:
 
 # Architektur
 ## Komponentenübersicht
-
+![Component Diagram](https://github.com/rene-anderes/hexagonal-cookbook/blob/master/docu/Component%20Diagram.jpg)
