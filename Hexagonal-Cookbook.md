@@ -1,3 +1,4 @@
+# Motivation
 Die Architekturüberlegungen von [Alistair Cockburn](http://alistair.cockburn.us) Cockburn die er '[hexagonale architecture](http://alistair.cockburn.us/Hexagonal+architecture)' nennt, inspirierte mich zu dieser Umsetzung.
 
 Die Idee: Ein Framework für die Verwaltung von Rezepten auf Basis der hexagonalen Architektur. Der Anwender diesers Frameworks muss nur die entsprechenden Ports implementieren (die Implementierungen heissen dann Adapter) und kann damit Rezepte erfassen, mutieren und löschen. 
@@ -5,3 +6,7 @@ Die Idee: Ein Framework für die Verwaltung von Rezepten auf Basis der hexagonal
 Vorteile: 
 * Einfache Testbarkeit, da keine direkte Abhängigkeit zwischen UI, Repository und Notification besteht.
 * Einfaches Auswechseln von UI, Repository und Notification je nach Bedarf
+
+# Architektur
+## Komponentenübersicht
+
