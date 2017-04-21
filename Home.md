@@ -1,6 +1,6 @@
 # Hexagonal Architecture
 ## Motivation
-Die Architekturüberlegungen von [Alistair Cockburn](http://alistair.cockburn.us) Cockburn die er '[hexagonale architecture](http://alistair.cockburn.us/Hexagonal+architecture)' nennt, inspirierte mich zu dieser Umsetzung.
+Die Architekturüberlegungen von [Alistair Cockburn](http://alistair.cockburn.us), die er '[hexagonale architecture](http://alistair.cockburn.us/Hexagonal+architecture)' nennt, inspirierte mich zu dieser Umsetzung.
 
 Die Idee: Ein Framework für die Verwaltung von Rezepten auf Basis der hexagonalen Architektur. Der Anwender diesers Frameworks muss nur die entsprechenden Ports implementieren (die Implementierungen heissen dann Adapter) und kann damit Rezepte erfassen, mutieren und löschen. 
 
